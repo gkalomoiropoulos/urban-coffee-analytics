@@ -37,7 +37,7 @@ Store-level costs, margins and customer ratings for the fourth quarter of 2025.
 
 Compare a selected store and KPI with the chain average. This example shows how other expenses at the Kolonaki store changed from 2024 to 2025.
 
-![Store Diagnostics with Kolonaki and Other Expenses selected](assets/screenshots/store-diagnostics.webp)
+![Store Diagnostics with Kolonaki and Other Expenses selected](assets/screenshots/store-diagnostics.png)
 
 ### Performance Gaps
 
