@@ -32,7 +32,7 @@ s.to_csv(OUT/'store_performance.csv',index=False,float_format='%.4f')
 q=d.groupby('quarter')[['revenue','operating_profit']].sum()
 q['margin_pct']=100*q.operating_profit/q.revenue
 q.to_csv(OUT/'quarter_performance.csv',float_format='%.4f')
-bridge={'revenue_change':float(delta.revenue),'cogs_effect':float(-delta.cogs),'opex_effect':float(-delta.operating_expenses),'profit_change':float(delta.operating_profit)}
+bridge={'revenue_change':float(delta.revenue),'cogs_effect':float(-delta.cogs),'operating_costs_effect':float(-delta.operating_expenses),'profit_change':float(delta.operating_profit)}
 assert abs(sum(list(bridge.values())[:3])-bridge['profit_change'])<.01
 r={'yearly':{str(k):{a:round(float(b),2) for a,b in v.items()} for k,v in y.to_dict('index').items()},'bridge':{k:round(v,2) for k,v in bridge.items()},'revenue_yoy_pct':round(100*delta.revenue/y.loc[2024,'revenue'],2),'profit_yoy_pct':round(100*delta.operating_profit/y.loc[2024,'operating_profit'],2),'margin_change_pp':round(delta.margin_pct,2),'payroll_increase':round(delta.payroll,2),'loss_stores':int((s.loss_quarters>0).sum()),'loss_quarters':int(s.loss_quarters.sum()),'lowest_margin_stores':s.head(5).round(2).to_dict('records')}
 (OUT/'management_review.json').write_text(json.dumps(r,indent=2),encoding='utf-8')

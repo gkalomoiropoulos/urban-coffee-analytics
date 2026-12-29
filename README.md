@@ -8,7 +8,7 @@ Sales grew in 2025, but profit fell. What caused the decline, which stores need 
 
 ## Key findings
 
-Revenue increased by **1.38%** to €10.35 million in 2025, while operating profit fell by **4.35%** to €1.37 million. Operating costs increased by €164,529, including €130,904 in additional staff costs. Seven stores made a loss in at least one quarter during the two-year period.
+Revenue increased by **1.38%** to €10.35 million in 2025, while operating profit fell by **4.35%** to €1.37 million. Operating costs increased by €164,529. Staff costs also increased by €130,904. Seven stores made a loss in at least one quarter during the two-year period.
 
 ## Power BI report
 

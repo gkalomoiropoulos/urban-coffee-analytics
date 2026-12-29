@@ -32,4 +32,8 @@ erDiagram
   }
 ```
 
-Financial columns use euros; labor hours use hours. The operating margin is the weighted total profit divided by total revenue. Waste classification relative to COGS/OPEX is not independently established; do not assume an additive saving without accounting review. Source: existing synthetic quarterly financials (2024–2025). No personally identifiable records are included. No raw-data cleaning issues were artificially inserted into these already aggregated outputs.
+All financial amounts are in euros (€). Working time is measured in hours. The operating profit margin is total operating profit divided by total revenue.
+
+It is not clear whether waste costs are already included in the cost of goods sold (COGS) or operating costs. Check the accounting records before adding savings from different cost categories together.
+
+The dataset contains synthetic quarterly financial results for 2024 and 2025. It does not contain personal information or individual sales records. The data was already summarized by store and quarter, so no artificial data errors were added.

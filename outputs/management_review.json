@@ -28,7 +28,7 @@
   "bridge": {
     "revenue_change": 141001.8,
     "cogs_effect": -38577.45,
-    "opex_effect": -164528.96,
+    "operating_costs_effect": -164528.96,
     "profit_change": -62104.61
   },
   "revenue_yoy_pct": 1.38,
