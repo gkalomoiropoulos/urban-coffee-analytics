@@ -10,9 +10,18 @@ Sales grew in 2025, but profit fell. What caused the decline, which stores need 
 
 Revenue increased by **1.38%** to €10.35 million in 2025, while operating profit fell by **4.35%** to €1.37 million. Operating costs increased by €164,529, including €130,904 in additional staff costs. Seven stores made a loss in at least one quarter during the two-year period.
 
-![Management dashboard showing quarterly profit margins, changes in annual profit and stores with the lowest margins](assets/management_dashboard.png)
+## Power BI report
 
-*Dashboard preview created with Python.*
+[Download the original Power BI report (.pbix)](powerbi/Urban_Coffee.pbix) and open it in Power BI Desktop to explore the results.
+
+| Report page | What you can explore |
+|---|---|
+| Executive Dashboard | Select a store and year to see revenue, profit and margins. |
+| KPI Benchmarking | Compare store costs and performance by year and quarter. |
+| Store Diagnostics | Select a store and KPI and compare its results with the chain average. |
+| Performance Gaps | Select a store and KPI to see the gap from the chain average over time. |
+
+A [separate Python summary chart](assets/management_dashboard.png) is also available. It is not a screenshot of the Power BI report.
 
 ## Financial performance
 
@@ -61,7 +70,7 @@ The dataset contains 240 records covering 30 stores and 8 quarters. The SQL data
 - [Dashboard generation](src/build_review.py)
 - [Analysis results](outputs/)
 
-The dataset is synthetic and does not contain real company records or individual sales transactions. The original Power BI report is not included in this repository.
+The dataset is synthetic and does not contain real company records or individual sales transactions. The original interactive Power BI report is included in the repository.
 
 ## Run the analysis
 
