@@ -1,6 +1,6 @@
 # Urban Coffee | Store Profitability & Cost Control
 
-A financial analysis of a fictional coffee chain with 30 stores. The project uses synthetic data for 2024 and 2025.
+A financial analysis of a coffee chain with 30 stores. The project uses synthetic data for 2024 and 2025.
 
 ## Business question
 
@@ -20,6 +20,24 @@ Revenue increased by **1.38%** to €10.35 million in 2025, while operating prof
 | KPI Benchmarking | Compare store costs and performance by year and quarter. |
 | Store Diagnostics | Select a store and KPI and compare its results with the chain average. |
 | Performance Gaps | Select a store and KPI to see the gap from the chain average over time. |
+
+### Executive Dashboard
+
+Revenue, profit and operating margin for the Kypseli store in 2025.
+
+![Executive Dashboard with Kypseli and 2025 selected](assets/screenshots/executive-dashboard-kypseli.webp)
+
+### KPI Benchmarking
+
+Store-level costs, margins and customer ratings for the fourth quarter of 2025.
+
+![KPI Benchmarking for Q4 2025](assets/screenshots/kpi-benchmarking.webp)
+
+### Performance Gaps
+
+The difference between payroll costs as a share of revenue at the Katerini store and the chain average from 2024 to 2025.
+
+![Performance Gaps with Katerini and Payroll selected](assets/screenshots/performance-gaps.webp)
 
 A [separate Python summary chart](assets/management_dashboard.png) is also available. It is not a screenshot of the Power BI report.
 
