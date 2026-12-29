@@ -33,6 +33,12 @@ Store-level costs, margins and customer ratings for the fourth quarter of 2025.
 
 ![KPI Benchmarking for Q4 2025](assets/screenshots/kpi-benchmarking.webp)
 
+### Store Diagnostics
+
+Compare a selected store and KPI with the chain average. This example shows how other expenses at the Kolonaki store changed from 2024 to 2025.
+
+![Store Diagnostics with Kolonaki and Other Expenses selected](assets/screenshots/store-diagnostics.webp)
+
 ### Performance Gaps
 
 The difference between payroll costs as a share of revenue at the Katerini store and the chain average from 2024 to 2025.
