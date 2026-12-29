@@ -57,7 +57,7 @@ The build checks unique store-quarter keys, completeness, financial reconciliati
 
 Across both years, the original synthetic baseline totals €20.56m revenue and €2.79m operating profit (13.58% operating margin). A peer-average benchmarking exercise suggests €775.9k in theoretical gross savings and a modeled 17.36% margin across two years. This is **not a forecast, implementation result or guaranteed saving**. Rent is often contractually fixed, payroll affects capacity and service, and waste accounting may overlap with other costs. Savings additivity, causal effects and implementation costs have not been independently established. The management dashboard deliberately presents baseline actuals within the synthetic scenario, not the hypothetical savings.
 
-Data were generated for a fictional case study, then analyzed with AI-assisted Python and SQL. Validation and business interpretation require human review. The underlying data are quarterly aggregates; raw ETL and the original Power BI report are not included in this review draft.
+This case study uses synthetic quarterly financial data. The analysis is reproducible with the Python scripts and SQL queries provided. Raw transaction-level ETL and the original Power BI report are not included in this release.
 
 ## Status
 
