@@ -1,48 +1,71 @@
 # Urban Coffee | Store Profitability & Cost Control
 
-A business analytics case study on a fictional 30-store coffee chain, using synthetic financial data for 2024–2025.
-
-## Executive summary
-
-Revenue rose **1.38%** to €10.35 million in 2025, yet operating profit fell **4.35%** to €1.37 million. Operating margin declined from 13.98% to 13.19%. Operating expenses increased €164.5k, including €130.9k more payroll costs; cost growth outweighed the additional gross profit. Seven stores posted losses in at least one quarter over two years, making a targeted store-level review preferable to across-the-board cuts.
-
-![Management dashboard showing quarterly margin, annual profit drivers and the lowest-margin stores](assets/management_dashboard.png)
+A financial analysis of a fictional coffee chain with 30 stores. The project uses synthetic data for 2024 and 2025.
 
 ## Business question
 
-Which operating costs and stores deserve management's attention when revenue grows but profitability deteriorates?
+Sales grew in 2025, but profit fell. What caused the decline, which stores need attention, and where could the business reduce costs?
 
-The case examines year-on-year performance, store-level profitability, cost drivers and potential management responses. It is not a report about an actual coffee company.
+## Key findings
 
-## Performance analysis
+Revenue increased by **1.38%** to €10.35 million in 2025, while operating profit fell by **4.35%** to €1.37 million. Operating costs increased by €164,529, including €130,904 in additional staff costs. Seven stores made a loss in at least one quarter during the two-year period.
+
+![Management dashboard showing quarterly profit margins, changes in annual profit and stores with the lowest margins](assets/management_dashboard.png)
+
+*Dashboard preview created with Python.*
+
+## Financial performance
 
 | Metric | 2024 | 2025 | Change |
 |---|---:|---:|---:|
 | Revenue | €10,211,322 | €10,352,324 | +1.38% |
 | Operating profit | €1,427,525 | €1,365,420 | −4.35% |
-| Operating margin | 13.98% | 13.19% | −0.79 pp |
-| Payroll | €3,822,598 | €3,953,502 | +€130,904 |
+| Operating profit margin | 13.98% | 13.19% | −0.79 percentage points |
+| Staff costs | €3,822,598 | €3,953,502 | +€130,904 |
 
-The change in profit reconciles exactly: €141,001.80 incremental revenue less €38,577.45 incremental COGS and €164,528.96 incremental operating expenses yields a €62,104.61 decline. Payroll represents about 80% of the OPEX increase, assuming the payroll field is included in OPEX, and is the first cost driver to investigate.
+The business earned €141,002 in additional revenue. However, the cost of goods sold (COGS) increased by €38,577 and operating costs rose by €164,529. As a result, operating profit fell by €62,105.
 
-The weakest two-year store margin is Veria Center at 1.36%, with four loss-making quarters. Thessaloniki Aristotelous follows at 2.64%, with three loss-making quarters. The quarter-level pattern suggests seasonality, but two years is not enough to establish a robust long-term seasonal forecast.
+If staff costs are included in the operating costs column, they account for about 80% of the increase. This makes staffing an important area to review.
+
+## Store performance
+
+Veria Center had the lowest operating profit margin (1.36%) over the two years and made a loss in four quarters. Thessaloniki Aristotelous had the second-lowest margin (2.64%) and made a loss in three quarters.
+
+The quarterly results suggest possible seasonal patterns. However, two years of data are not enough to build a reliable long-term seasonal forecast.
 
 ## Recommendations
 
-| Priority | Action | Measurement |
-|---|---|---|
-| 1 | Review staffing by store and high/low demand period; investigate payroll productivity before changing staffing | Payroll per order, gross profit per labor hour, customer satisfaction |
-| 2 | Review the seven stores with loss-making quarters; start with Veria Center and Thessaloniki Aristotelous | Quarterly operating margin, loss-quarter recurrence |
-| 3 | Pilot waste-reduction measures and investigate lease economics separately | Waste / COGS, rent efficiency, realized net savings |
-| 4 | Monitor monthly or quarterly performance after interventions | Weighted operating margin and service quality |
+| Action | How to measure progress |
+|---|---|
+| Review staffing levels during busy and quiet periods. | Staff cost per order, gross profit per hour worked, customer satisfaction |
+| Review the seven stores that made a quarterly loss, starting with Veria Center and Thessaloniki Aristotelous. | Quarterly profit margin, number of quarters with a loss |
+| Look for ways to reduce waste and review rental costs. | Waste costs, rent as a share of revenue, actual savings |
+| Monitor results after making changes. | Overall operating profit margin and service quality |
 
-## Data structure and reproducibility
+## Cost reduction scenario
 
-240 store-quarter rows, 30 stores, eight quarters. The original synthetic financial table is preserved in [data](data/store_quarter_financials.csv). The [data model](docs/data_model.md) normalizes these observations into two dimension tables and a fact table, with explicit SQL primary and foreign keys. No transaction-level source is claimed.
+Total revenue for both years was €20.56 million, with an operating profit of €2.79 million and a margin of 13.58%.
 
-[SQL management analysis](sql/management_review.sql) | [Python analysis](src/analyze.py) | [Dashboard generation](src/build_review.py) | [Numerical outputs](outputs/)
+Comparing stores with the average performance of similar stores suggests possible gross savings of €775,900. Under this scenario, the operating profit margin would increase to 17.36%.
 
-Run locally using Python 3.10+:
+These figures are theoretical, not a forecast or actual savings. Rent may be fixed by contract, changes to staffing may affect service quality, and some waste costs may overlap with other expenses. The analysis does not prove that all savings can be achieved together or account for the full cost of making these changes.
+
+## Dataset and tools
+
+The dataset contains 240 records covering 30 stores and 8 quarters. The SQL data model has two dimension tables and one fact table.
+
+- [Dataset (CSV)](data/store_quarter_financials.csv)
+- [Data model](docs/data_model.md)
+- [SQL queries](sql/management_review.sql)
+- [Python analysis](src/analyze.py)
+- [Dashboard generation](src/build_review.py)
+- [Analysis results](outputs/)
+
+The dataset is synthetic and does not contain real company records or individual sales transactions. The original Power BI report is not included in this repository.
+
+## Run the analysis
+
+Requires Python 3.10 or later.
 
 ```bash
 pip install -r requirements.txt
@@ -51,14 +74,4 @@ python src/build_review.py
 python -m unittest discover -s tests
 ```
 
-The build checks unique store-quarter keys, completeness, financial reconciliation, dimension consistency and SQLite referential integrity. The separate analysis script reproduces the original peer-average scenario.
-
-## What-if scenario and limitations
-
-Across both years, the original synthetic baseline totals €20.56m revenue and €2.79m operating profit (13.58% operating margin). A peer-average benchmarking exercise suggests €775.9k in theoretical gross savings and a modeled 17.36% margin across two years. This is **not a forecast, implementation result or guaranteed saving**. Rent is often contractually fixed, payroll affects capacity and service, and waste accounting may overlap with other costs. Savings additivity, causal effects and implementation costs have not been independently established. The management dashboard deliberately presents baseline actuals within the synthetic scenario, not the hypothetical savings.
-
-This case study uses synthetic quarterly financial data. The analysis is reproducible with the Python scripts and SQL queries provided. Raw transaction-level ETL and the original Power BI report are not included in this release.
-
-## Status
-
-Public portfolio release (V2). The static dashboard is included; the original Power BI report and raw transaction-level ETL are outside the scope of this release.
+The checks cover missing values, duplicate store and quarter records, financial calculations and SQL table relationships.
