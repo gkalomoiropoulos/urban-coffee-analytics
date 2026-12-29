@@ -1,0 +1,68 @@
+{
+  "rows": 240,
+  "stores": 30,
+  "quarters": 8,
+  "revenue": 20563645.2,
+  "operating_profit": 2792944.57,
+  "operating_margin_pct": 13.58,
+  "loss_making_store_quarters": 17,
+  "loss_making_stores": 7,
+  "theoretical_savings": {
+    "rent": 321436.93,
+    "payroll": 418644.81,
+    "waste": 35850.99
+  },
+  "theoretical_savings_total": 775932.73,
+  "scenario_operating_profit": 3568877.3,
+  "scenario_operating_margin_pct": 17.36,
+  "quarterly": [
+    {
+      "quarter": "2024Q1",
+      "revenue": 2296732.6,
+      "operating_profit": 237367.85,
+      "operating_margin_pct": 10.34
+    },
+    {
+      "quarter": "2024Q2",
+      "revenue": 2733017.5,
+      "operating_profit": 450107.68,
+      "operating_margin_pct": 16.47
+    },
+    {
+      "quarter": "2024Q3",
+      "revenue": 2830692.4,
+      "operating_profit": 485584.19,
+      "operating_margin_pct": 17.15
+    },
+    {
+      "quarter": "2024Q4",
+      "revenue": 2350879.2,
+      "operating_profit": 254464.87,
+      "operating_margin_pct": 10.82
+    },
+    {
+      "quarter": "2025Q1",
+      "revenue": 2291473.5,
+      "operating_profit": 213215.89,
+      "operating_margin_pct": 9.3
+    },
+    {
+      "quarter": "2025Q2",
+      "revenue": 2763560.7,
+      "operating_profit": 424367.49,
+      "operating_margin_pct": 15.36
+    },
+    {
+      "quarter": "2025Q3",
+      "revenue": 2887472.2,
+      "operating_profit": 477383.85,
+      "operating_margin_pct": 16.53
+    },
+    {
+      "quarter": "2025Q4",
+      "revenue": 2409817.1,
+      "operating_profit": 250452.75,
+      "operating_margin_pct": 10.39
+    }
+  ]
+}

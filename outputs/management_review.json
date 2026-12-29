@@ -1,0 +1,87 @@
+{
+  "yearly": {
+    "2024": {
+      "revenue": 10211321.7,
+      "cogs": 2806463.65,
+      "operating_expenses": 5977333.46,
+      "operating_profit": 1427524.59,
+      "gross_profit": 7404858.05,
+      "rent": 582000.0,
+      "payroll": 3822598.13,
+      "waste": 198831.56,
+      "orders": 2786328.0,
+      "margin_pct": 13.98
+    },
+    "2025": {
+      "revenue": 10352323.5,
+      "cogs": 2845041.1,
+      "operating_expenses": 6141862.42,
+      "operating_profit": 1365419.98,
+      "gross_profit": 7507282.4,
+      "rent": 582000.0,
+      "payroll": 3953501.97,
+      "waste": 203462.71,
+      "orders": 2823864.0,
+      "margin_pct": 13.19
+    }
+  },
+  "bridge": {
+    "revenue_change": 141001.8,
+    "cogs_effect": -38577.45,
+    "opex_effect": -164528.96,
+    "profit_change": -62104.61
+  },
+  "revenue_yoy_pct": 1.38,
+  "profit_yoy_pct": -4.35,
+  "margin_change_pp": -0.79,
+  "payroll_increase": 130903.84,
+  "loss_stores": 7,
+  "loss_quarters": 17,
+  "lowest_margin_stores": [
+    {
+      "store_id": 16,
+      "city": "Veria",
+      "area": "Center",
+      "revenue": 489554.3,
+      "operating_profit": 6645.28,
+      "loss_quarters": 4,
+      "margin_pct": 1.36
+    },
+    {
+      "store_id": 11,
+      "city": "Thessaloniki",
+      "area": "Aristotelous",
+      "revenue": 597650.3,
+      "operating_profit": 15801.78,
+      "loss_quarters": 3,
+      "margin_pct": 2.64
+    },
+    {
+      "store_id": 1,
+      "city": "Athens",
+      "area": "Syntagma",
+      "revenue": 545332.9,
+      "operating_profit": 17095.39,
+      "loss_quarters": 2,
+      "margin_pct": 3.13
+    },
+    {
+      "store_id": 2,
+      "city": "Athens",
+      "area": "Kolonaki",
+      "revenue": 560593.7,
+      "operating_profit": 18120.87,
+      "loss_quarters": 3,
+      "margin_pct": 3.23
+    },
+    {
+      "store_id": 25,
+      "city": "Xanthi",
+      "area": "University Area",
+      "revenue": 434899.5,
+      "operating_profit": 14299.27,
+      "loss_quarters": 2,
+      "margin_pct": 3.29
+    }
+  ]
+}
